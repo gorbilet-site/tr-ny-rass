@@ -46,7 +46,7 @@ function Codes({ code, delay }: { code: string; delay: number }) {
       cells
       delay={delay}
       className="flex gap-1"
-      cellClassName="relative grid h-9 w-7 place-items-center overflow-hidden rounded-md bg-ink font-display text-[15px] text-paper after:absolute after:inset-x-0 after:top-1/2 after:h-px after:bg-paper/15 sm:h-10 sm:w-8 sm:text-base"
+      cellClassName="relative grid h-9 w-7 place-items-center overflow-hidden rounded-md bg-blue-deep font-display text-[15px] text-paper after:absolute after:inset-x-0 after:top-1/2 after:h-px after:bg-paper/15 sm:h-10 sm:w-8 sm:text-base"
     />
   );
 }
@@ -83,7 +83,7 @@ function Row({ city, index, open, onToggle }: { city: City; index: number; open:
       <span className="col-span-2 hidden items-center justify-end gap-3 md:flex">
         <span
           className={`whitespace-nowrap rounded-full px-3 py-1 text-[13px] font-semibold transition-colors duration-500 ${
-            open ? "bg-blue text-ink" : "bg-blush text-blue-deep group-hover:bg-paper"
+            open ? "bg-blush text-ink" : "bg-blush text-blue-deep group-hover:bg-paper"
           }`}
         >
           {isList ? `${(city as ListCity).ideas.length} идей` : "Готовый гид"}
@@ -148,7 +148,7 @@ function Action({ isList, open }: { isList: boolean; open: boolean }) {
     <span
       aria-hidden
       className={`grid size-11 shrink-0 place-items-center rounded-full transition-all duration-500 ease-out-expo ${
-        open ? "bg-blue text-ink" : "bg-ink text-paper group-hover:bg-paper group-hover:text-ink"
+        open ? "bg-blush text-ink" : "bg-blue-deep text-paper group-hover:bg-paper group-hover:text-ink"
       }`}
     >
       {isList ? (

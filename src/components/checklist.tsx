@@ -83,7 +83,7 @@ export function Progress({ done, tone = "light" }: { done: boolean[]; tone?: "li
           <span
             key={i}
             className={`h-2 flex-1 rounded-full transition-colors duration-500 ${
-              d ? (tone === "dark" ? "bg-paper" : "bg-blue") : tone === "dark" ? "bg-paper/25" : "bg-ink/10"
+              d ? (tone === "dark" ? "bg-paper" : "bg-blue") : tone === "dark" ? "bg-paper/25" : "bg-blue-deep/10"
             }`}
           />
         ))}
@@ -117,7 +117,7 @@ export function IdeasList({
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.05 * i, duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
             className={`group/idea relative flex min-w-0 flex-col rounded-[22px] border bg-paper transition-[border-color,box-shadow] duration-300 ${
-              checked ? "border-blue/40" : "border-line hover:border-ink/15 hover:shadow-[0_18px_40px_-24px_rgba(22,22,22,0.35)]"
+              checked ? "border-blue/40" : "border-line hover:border-ink/15 hover:shadow-[0_18px_40px_-24px_rgba(36,78,120,0.18)]"
             }`}
           >
             <label htmlFor={id} className="flex cursor-pointer items-start gap-4 p-5 pb-4">
@@ -125,7 +125,7 @@ export function IdeasList({
               <span
                 aria-hidden
                 className={`mt-0.5 grid size-7 shrink-0 place-items-center rounded-full border-2 transition-all duration-300 peer-focus-visible:ring-2 peer-focus-visible:ring-ink peer-focus-visible:ring-offset-2 ${
-                  checked ? "scale-105 border-blue bg-blue text-ink" : "border-ink/20 text-transparent group-hover/idea:border-blue/60"
+                  checked ? "scale-105 border-blue bg-blush text-ink" : "border-ink/20 text-transparent group-hover/idea:border-blue/60"
                 }`}
               >
                 <Check className="size-4" strokeWidth={3} />
@@ -139,24 +139,26 @@ export function IdeasList({
                 href={href}
                 target="_blank"
                 rel="noopener"
-                className="group/t mx-3 mb-3 mt-auto grid grid-cols-[1fr_auto] items-center gap-x-3 gap-y-1.5 rounded-2xl bg-blush p-3.5 transition-colors duration-300 hover:bg-blue sm:grid-cols-[auto_minmax(0,1fr)_auto]"
+                className="group/t mx-3 mb-3 mt-auto grid grid-cols-[1fr_auto] items-center gap-x-3 gap-y-1.5 rounded-2xl bg-blush p-3.5 transition-colors duration-300 hover:bg-snow sm:grid-cols-[auto_minmax(0,1fr)_auto]"
               >
                 <span className="col-span-2 mb-2 overflow-hidden rounded-xl sm:col-span-3">
                   <OfferPhoto href={idea.href} alt={idea.ticket ?? idea.text} />
                 </span>
                 {discount ? (
-                  <span className="w-fit rounded-lg bg-blue px-2 py-1 font-display text-[15px] leading-none text-ink transition-colors duration-300 group-hover/t:bg-ink group-hover/t:text-paper">
+                  <span className="w-fit rounded-lg bg-blue-deep px-2 py-1 font-display text-[15px] leading-none text-paper transition-colors duration-300 group-hover/t:bg-blue-deep group-hover/t:text-paper">
                     {discount}
                   </span>
                 ) : (
                   <span />
                 )}
                 <span className="col-span-2 row-start-3 min-w-0 text-[15px] font-semibold leading-snug sm:col-span-1 sm:row-auto">{idea.ticket ?? "Билет на Горбилете"}</span>
-                <span className="col-start-2 row-start-2 grid size-8 place-items-center rounded-full bg-paper text-ink transition-colors duration-300 group-hover/t:bg-ink group-hover/t:text-paper sm:col-start-auto sm:row-auto">
+                <span className="col-start-2 row-start-2 grid size-8 place-items-center rounded-full bg-paper text-ink transition-colors duration-300 group-hover/t:bg-blue-deep group-hover/t:text-paper sm:col-start-auto sm:row-auto">
                   <ArrowUpRight className="size-4 transition-transform duration-300 group-hover/t:-translate-y-0.5 group-hover/t:translate-x-0.5" />
                 </span>
                 {idea.note && <span className="col-span-2 text-[13px] leading-snug text-ink/70 sm:col-span-3">{idea.note}</span>}
-                <span className="sr-only">. Купить билет со скидкой на Горбилете, откроется в новой вкладке</span>
+                {idea.price && <span className="col-span-2 mt-2 block whitespace-nowrap text-lg font-bold text-blue-deep sm:col-span-3">{idea.price}</span>}
+                {idea.dates && <span className="col-span-2 block text-[13px] leading-snug text-mist sm:col-span-3">{idea.dates}</span>}
+                <span className="sr-only">. Выбрать билеты на Горбилете, откроется в новой вкладке</span>
               </a>
             )}
           </motion.li>

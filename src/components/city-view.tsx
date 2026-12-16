@@ -26,7 +26,7 @@ export function CityView({ city }: { city: ListCity }) {
 
   return (
     <>
-      <section className="grain relative isolate overflow-hidden bg-blue text-ink">
+      <section className="grain relative isolate overflow-hidden bg-blush text-ink">
         <div aria-hidden className="pointer-events-none absolute -right-[25%] -top-[40%] -z-10 size-[80vw] rounded-full bg-[radial-gradient(circle,rgba(255,255,255,0.28),transparent_60%)]" />
         <div className="shell pb-16 pt-28 sm:pb-24 sm:pt-36">
           <Link href="/#kuda" className="group inline-flex items-center gap-2 text-[15px] font-medium text-ink/75 hover:text-ink">
@@ -38,7 +38,7 @@ export function CityView({ city }: { city: ListCity }) {
               text={city.code}
               cells
               className="flex gap-1"
-              cellClassName="grid h-12 w-10 place-items-center rounded-lg bg-ink font-display text-xl text-paper"
+              cellClassName="grid h-12 w-10 place-items-center rounded-lg bg-blue-deep font-display text-xl text-paper"
             />
             <span className="text-sm font-semibold uppercase tracking-[0.16em] text-ink/70">Рейс на каникулы</span>
           </div>
@@ -70,7 +70,7 @@ export function CityView({ city }: { city: ListCity }) {
       <section className="bg-blush py-16 sm:py-24" aria-labelledby="tickets-title">
         <div className="shell">
           <h2 id="tickets-title" className="display text-[clamp(1.8rem,4vw,3rem)]">
-            Экскурсии со скидкой
+            Билеты и экскурсии
           </h2>
           <ul className="mt-10 border-t-2 border-ink">
             {tickets.map((t) => {
@@ -93,12 +93,14 @@ export function CityView({ city }: { city: ListCity }) {
                         </span>
                       <span className="block text-lg font-semibold leading-snug transition-colors group-hover:text-blue-deep sm:text-xl">{t.ticket}</span>
                       {t.note && <span className="mt-1 block text-[15px] leading-snug text-mist">{t.note}</span>}
+                      {t.price && <span className="mt-3 block whitespace-nowrap font-bold text-blue-deep">{t.price}</span>}
+                      {t.dates && <span className="mt-1 block text-sm text-mist">{t.dates}</span>}
                       </span>
                     </span>
-                    <span className="hidden text-[15px] font-semibold text-blue-deep sm:block">Купить со скидкой</span>
+                    <span className="hidden text-[15px] font-semibold text-blue-deep sm:block">Выбрать билеты</span>
                     <span className="flex items-center justify-end gap-3 sm:justify-start">
-                      {d && <span className="rounded-xl bg-blue px-3 py-2 font-display text-[17px] text-ink">{d}</span>}
-                      <span className="grid size-10 place-items-center rounded-full bg-ink text-paper transition-colors group-hover:bg-blue">
+                      {d && <span className="rounded-xl bg-blue-deep px-3 py-2 font-display text-[17px] text-paper">{d}</span>}
+                      <span className="grid size-10 place-items-center rounded-full bg-blue-deep text-paper transition-colors group-hover:bg-blue">
                         <ArrowRight className="size-4 -rotate-45" />
                       </span>
                     </span>
@@ -115,9 +117,9 @@ export function CityView({ city }: { city: ListCity }) {
         <div className="shell">
           <Link
             href={`/goroda/${next.slug}`}
-            className="group relative block overflow-hidden rounded-[32px] bg-ink p-8 text-paper transition-colors duration-700 hover:text-ink sm:p-12"
+            className="group relative block overflow-hidden rounded-[32px] bg-blue-deep p-8 text-paper transition-colors duration-700 hover:text-ink sm:p-12"
           >
-            <span aria-hidden className="absolute inset-0 origin-left scale-x-0 bg-blue transition-transform duration-700 ease-out-expo group-hover:scale-x-100" />
+            <span aria-hidden className="absolute inset-0 origin-left scale-x-0 bg-blush transition-transform duration-700 ease-out-expo group-hover:scale-x-100" />
             <span className="relative block text-sm font-semibold uppercase tracking-[0.16em] opacity-70">Следующий рейс</span>
             <span className="relative mt-4 flex items-end justify-between gap-6">
               <span className="display text-[clamp(2rem,6vw,5rem)] [overflow-wrap:anywhere]">{next.name}</span>

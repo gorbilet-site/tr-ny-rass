@@ -18,8 +18,8 @@ export function Hero() {
   const passY = useTransform(scrollYProgress, [0, 1], [0, reduce ? 0 : -140]);
 
   return (
-    <section ref={ref} className="grain relative isolate overflow-hidden bg-blue text-ink">
-      {/* мягкая глубина фона: только оттенки фирменного красного */}
+    <section ref={ref} className="grain relative isolate overflow-hidden bg-blush text-ink">
+      {/* Светлая зимняя палитра */}
       <div aria-hidden className="pointer-events-none absolute inset-0 -z-10">
         <div className="absolute -right-[20%] -top-[30%] size-[80vw] rounded-full bg-[radial-gradient(circle,rgba(255,255,255,0.28),transparent_60%)]" />
         <div className="absolute -bottom-[40%] -left-[20%] size-[70vw] rounded-full bg-[radial-gradient(circle,rgba(20,80,190,0.35),transparent_65%)]" />
@@ -32,8 +32,8 @@ export function Hero() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, ease }}
         >
-          <span className="whitespace-nowrap rounded-full bg-ink px-2 py-0.5 text-[11px] font-bold uppercase tracking-wide text-paper">
-            Black Friday
+          <span className="whitespace-nowrap rounded-full bg-blue-deep px-2 py-0.5 text-[11px] font-bold uppercase tracking-wide text-paper">
+            Зима 2026/27
           </span>
           {site.tagline}
         </motion.p>
@@ -63,7 +63,7 @@ export function Hero() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.9, delay: 0.55, ease }}
           >
-            {site.lead}. Выбирайте город, отмечайте идеи и покупайте билеты дешевле.
+            {site.lead}. Выбирайте город, отмечайте идеи и планируйте каникулы.
           </motion.p>
           <motion.div
             initial={reduce ? false : { opacity: 0, y: 16 }}
@@ -73,10 +73,10 @@ export function Hero() {
           >
             <Link
               href="#kuda"
-              className="group relative inline-flex h-14 shrink-0 items-center gap-3 overflow-hidden whitespace-nowrap rounded-full bg-ink pl-7 pr-2 text-[17px] font-semibold text-paper"
+              className="group relative inline-flex h-14 shrink-0 items-center gap-3 overflow-hidden whitespace-nowrap rounded-full bg-blue-deep pl-7 pr-2 text-[17px] font-semibold text-paper"
             >
               <span className="relative z-10 transition-colors duration-500 group-hover:text-ink">Куда поехать?</span>
-              <span className="relative z-10 grid size-10 place-items-center rounded-full bg-blue text-ink transition-colors duration-500 group-hover:bg-ink group-hover:text-paper">
+              <span className="relative z-10 grid size-10 place-items-center rounded-full bg-blush text-ink transition-colors duration-500 group-hover:bg-blue-deep group-hover:text-paper">
                 <ArrowDown className="size-5 transition-transform duration-500 group-hover:translate-y-0.5" />
               </span>
               <span

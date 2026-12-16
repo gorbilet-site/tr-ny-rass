@@ -41,12 +41,12 @@ export function Header() {
         <div
           className={`mx-auto flex h-14 max-w-[1360px] items-center justify-between rounded-full pl-5 pr-2 transition-[background-color,box-shadow,color] duration-500 ease-out-expo sm:h-16 sm:pl-7 ${
             light
-              ? "bg-ink/90 text-paper shadow-[0_10px_40px_-12px_rgba(22,22,22,0.25)] backdrop-blur-xl"
+              ? "bg-paper/95 text-ink shadow-[0_10px_40px_-12px_rgba(36,78,120,0.18)] backdrop-blur-xl"
               : "bg-transparent text-ink"
           }`}
         >
           <Link href="/" aria-label="Новый год в новом городе. На главную" className="shrink-0" onClick={() => setOpen(false)}>
-            <Logo className="h-[18px] w-auto text-paper sm:h-[22px]" />
+            <Logo className="h-[18px] w-auto text-blue-deep sm:h-[22px]" />
           </Link>
 
           <nav aria-label="Основная навигация" className="hidden items-center gap-1 lg:flex">
@@ -55,7 +55,7 @@ export function Header() {
                 key={n.href}
                 href={n.href}
                 className={`rounded-full px-4 py-2 text-[15px] font-medium transition-colors ${
-                  light ? "text-paper/90 hover:bg-paper/10" : "text-ink hover:bg-paper/25"
+                  light ? "text-ink hover:bg-blush" : "text-ink hover:bg-paper/25"
                 }`}
               >
                 {n.label}
@@ -69,7 +69,7 @@ export function Header() {
               target="_blank"
               rel="noopener"
               className={`group hidden items-center gap-2 rounded-full px-5 py-2.5 text-[15px] font-semibold transition-colors sm:inline-flex ${
-                light ? "bg-blue text-ink hover:bg-paper" : "bg-ink text-paper hover:bg-paper hover:text-ink"
+                "bg-blue-deep text-paper hover:bg-blue-deep"
               }`}
             >
               На Горбилет
@@ -82,7 +82,7 @@ export function Header() {
               aria-controls="mobile-menu"
               aria-label={open ? "Закрыть меню" : "Открыть меню"}
               className={`grid size-11 place-items-center rounded-full transition-colors lg:hidden ${
-                light ? "bg-blue text-ink" : "bg-ink text-paper"
+                "bg-blue-deep text-paper"
               }`}
             >
               {open ? <X className="size-5" /> : <Menu className="size-5" />}
@@ -98,7 +98,7 @@ export function Header() {
             role="dialog"
             aria-modal="true"
             aria-label="Меню"
-            className="fixed inset-0 z-40 flex flex-col overflow-y-auto bg-blue text-ink lg:hidden"
+            className="fixed inset-0 z-40 flex flex-col overflow-y-auto bg-blush text-ink lg:hidden"
             initial={{ clipPath: "circle(0% at calc(100% - 44px) 44px)" }}
             animate={{ clipPath: "circle(150% at calc(100% - 44px) 44px)" }}
             exit={{ clipPath: "circle(0% at calc(100% - 44px) 44px)" }}
@@ -149,7 +149,7 @@ export function Header() {
                   href={site.gorbilet}
                   target="_blank"
                   rel="noopener"
-                  className="flex items-center justify-between rounded-full bg-ink px-6 py-4 font-semibold text-paper"
+                  className="flex items-center justify-between rounded-full bg-blue-deep px-6 py-4 font-semibold text-paper"
                 >
                   Все билеты на Горбилете
                   <ArrowUpRight className="size-5" />

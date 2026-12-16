@@ -3,7 +3,7 @@ import { MaskLines, Reveal } from "./motion";
 
 export function PageHero({ eyebrow, lines, children }: { eyebrow: string; lines: string[]; children?: ReactNode }) {
   return (
-    <section className="grain relative isolate overflow-hidden bg-blue text-ink">
+    <section className="grain relative isolate overflow-hidden bg-blush text-ink">
       <div aria-hidden className="pointer-events-none absolute -left-[20%] -top-[50%] -z-10 size-[80vw] rounded-full bg-[radial-gradient(circle,rgba(255,255,255,0.28),transparent_60%)]" />
       <div className="shell pb-16 pt-32 sm:pb-24 sm:pt-44">
         <p className="text-sm font-semibold uppercase tracking-[0.16em] text-ink/70">{eyebrow}</p>

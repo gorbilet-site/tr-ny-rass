@@ -55,7 +55,7 @@ export function BoardingPass({ className }: { className?: string }) {
       <div className="flex items-center justify-between gap-4 p-6 pt-5 sm:px-7" aria-hidden>
         <div className="flex h-10 items-stretch gap-[3px]">
           {bars.map((w, i) => (
-            <span key={i} className="bg-ink" style={{ width: w }} />
+            <span key={i} className="bg-blue-deep" style={{ width: w }} />
           ))}
         </div>
         <span className="display text-xl text-blue">НГ-27</span>

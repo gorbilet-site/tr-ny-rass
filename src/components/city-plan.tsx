@@ -29,7 +29,7 @@ export function CityPlan({ city }: { city: ListCity }) {
     <div className="grid grid-cols-1 gap-10 lg:grid-cols-12">
       <aside className="min-w-0 lg:col-span-4">
         <div className="lg:sticky lg:top-28">
-          <div className="ticket rounded-[28px] bg-ink p-7 text-paper [--notch-y:72%]">
+          <div className="ticket rounded-[28px] bg-blue-deep p-7 text-paper [--notch-y:72%]">
             <p className="text-sm font-semibold uppercase tracking-[0.14em] text-paper/60">Ваш план</p>
             <p className="display mt-4 text-[clamp(2.4rem,4vw,3.4rem)]">
               {count}

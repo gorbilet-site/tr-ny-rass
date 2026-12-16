@@ -55,7 +55,7 @@ const html = `<!doctype html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#3b8beb">
-<title>Новый год в новом городе. Чёрная пятница для ярких январских каникул | Горбилет</title>
+<title>Новый год в новом городе. Зимние путешествия в декабре и январе | Горбилет</title>
 <meta name="description" content="Куда поехать на январские каникулы. Москва, Петербург, Калининград, Казань и Нижний Новгород с идеями для поездки, экскурсиями и готовыми турами со скидками от Горбилета.">
 <link rel="icon" href="data:image/svg+xml;base64,${Buffer.from(icon).toString("base64")}">
 <style>

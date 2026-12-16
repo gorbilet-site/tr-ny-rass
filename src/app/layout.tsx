@@ -29,7 +29,7 @@ export const metadata: Metadata = {
   keywords: [
     "январские каникулы",
     "куда поехать на новый год",
-    "чёрная пятница",
+    "зимние путешествия",
     "экскурсии со скидкой",
     "Калининград",
     "Казань",
@@ -44,7 +44,7 @@ export const metadata: Metadata = {
     siteName: `${site.name} от Горбилета`,
     title: site.name,
     description: site.description,
-    images: [{ url: "/og.jpg", width: 1200, height: 630, alt: "Новый год в новом городе. Горбилет" }],
+    images: [{ url: `${site.url}/og-winter.png`, width: 1200, height: 630, alt: "Новый год в новом городе. Горбилет" }],
   },
   twitter: { card: "summary_large_image" },
   alternates: { canonical: "/" },

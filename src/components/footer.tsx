@@ -6,7 +6,7 @@ import { contacts, nav, site } from "@/lib/site";
 
 export function Footer() {
   return (
-    <footer className="grain relative isolate overflow-hidden bg-ink text-paper">
+    <footer className="grain relative isolate overflow-hidden bg-blush text-ink">
       <div className="shell relative pb-10 pt-20 sm:pt-28">
         <div className="grid gap-14 lg:grid-cols-12">
           <div className="lg:col-span-5">
@@ -19,10 +19,10 @@ export function Footer() {
               href={site.gorbilet}
               target="_blank"
               rel="noopener"
-              className="group mt-10 inline-flex h-14 items-center gap-3 rounded-full bg-blue pl-7 pr-2 text-[17px] font-semibold text-ink transition-colors duration-500 hover:bg-paper"
+              className="group mt-10 inline-flex h-14 items-center gap-3 rounded-full bg-blue-deep pl-7 pr-2 text-[17px] font-semibold text-paper transition-colors duration-500 hover:bg-blue-deep"
             >
               Все скидки на Горбилете
-              <span className="grid size-10 place-items-center rounded-full bg-ink text-paper">
+              <span className="grid size-10 place-items-center rounded-full bg-paper text-blue-deep">
                 <ArrowUpRight className="size-5 transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
               </span>
             </a>
@@ -30,7 +30,7 @@ export function Footer() {
 
           <nav aria-label="Разделы сайта" className="grid grid-cols-2 gap-10 sm:grid-cols-3 lg:col-span-7 lg:pl-10">
             <div>
-              <h2 className="text-sm font-semibold text-paper/70">Направления</h2>
+              <h2 className="text-sm font-semibold text-ink/70">Направления</h2>
               <ul className="mt-4 grid gap-3">
                 {cities.map((c) => (
                   <li key={c.slug}>
@@ -48,7 +48,7 @@ export function Footer() {
               </ul>
             </div>
             <div>
-              <h2 className="text-sm font-semibold text-paper/70">Сайт</h2>
+              <h2 className="text-sm font-semibold text-ink/70">Сайт</h2>
               <ul className="mt-4 grid gap-3">
                 {nav.map((n) => (
                   <li key={n.href}>
@@ -60,7 +60,7 @@ export function Footer() {
               </ul>
             </div>
             <div className="col-span-2 sm:col-span-1">
-              <h2 className="text-sm font-semibold text-paper/70">Поддержка</h2>
+              <h2 className="text-sm font-semibold text-ink/70">Поддержка</h2>
               <ul className="mt-4 grid gap-3">
                 <li>
                   <a href={`mailto:${contacts.email}`} className="inline-flex items-center gap-2 transition-opacity hover:opacity-70">
@@ -86,11 +86,11 @@ export function Footer() {
         </div>
 
         <div className="mt-20 sm:mt-28">
-          <Logo className="h-auto w-full" title="Горбилет" />
+          <Logo className="h-auto w-full text-blue-deep" title="Горбилет" />
         </div>
-        <div className="mt-8 flex flex-col gap-3 border-t border-paper/25 pt-6 text-sm text-paper/75 sm:flex-row sm:justify-between">
+        <div className="mt-8 flex flex-col gap-3 border-t border-ink/15 pt-6 text-sm text-ink/75 sm:flex-row sm:justify-between">
           <p>© 2026 Горбилет</p>
-          <p>Цены и скидки указаны на страницах событий и могут меняться</p>
+          <p>Цены и скидки проверены 16 декабря 2026 года. Условия могут меняться</p>
         </div>
       </div>
     </footer>

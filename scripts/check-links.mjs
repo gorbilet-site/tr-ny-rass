@@ -54,11 +54,12 @@ for (const photo of Object.values(photos)) {
   assert.ok(existsSync(resolve(root, `public${photo.src}`)), photo.src);
   assert.equal(new URL(photo.sourceUrl).hostname, "media.gorbilet.ru");
 }
-const spb = data.cities.find((c) => c.slug === "peterburg");
-assert.equal(spb.leadUrl, "https://www.black-friday-gorbilet.ru/");
-const moscow = data.cities.find((c) => c.slug === "moskva");
-assert.equal(moscow.leadUrl, "https://gorbilet-site.github.io/ogni-moskvy/");
-assert.equal(data.leadHref(moscow), "https://gorbilet-site.github.io/ogni-moskvy/?utm_source=vk&utm_medium=rassilka_tr&utm_campaign=moscow_newyear_moscow&utm_content=ogni-moskvy");
+assert.equal(data.listCities.length, 5);
+for (const slug of ["moskva", "peterburg"]) {
+  const city = data.cities.find(c => c.slug === slug);
+  assert.equal(city.kind, "list");
+  assert.equal(city.ideas.filter(i => i.href).length, 4);
+}
 assert.equal(data.contacts.vk, "https://vk.ru/gorbilet_travel");
 const preserved = new URL(data.withUtm("https://gorbilet.ru/spb/actions/example/?date=2027-01-01&utm_source=old#tickets", "spb"));
 assert.equal(preserved.searchParams.get("date"), "2027-01-01");
@@ -73,7 +74,7 @@ for (const [key, value] of Object.entries(generalExpected)) {
 checks.push({ title: "Общие переходы на Горбилет", url: data.site.gorbilet, ...generalExpected });
 const quote = (value) => `"${String(value).replaceAll('"', '""')}"`;
 const fields = ["title", "url", "utm_source", "utm_medium", "utm_campaign", "utm_content"];
-writeFileSync(resolve(root, "link-audit.csv"), "\uFEFF" + [fields, ...checks.map((c) => fields.map((f) => c[f]))].map((row) => row.map(quote).join(";")).join("\r\n"));
-console.log(`PASS: ${checks.length} marked links, all 6 requested tours, 18 local offer photos, VK and SPb links.`);
-console.log("PASS: Moscow points to published Ogni Moskvy with travel landing UTM.");
+writeFileSync(resolve(root, "link-audit.csv"), "\uFEFF" + [fields, ...checks.map((c) => fields.map((f) => c[f]))].map((row) => row.map(quote).join(";")).join("\n"));
+console.log(`PASS: ${checks.length} marked links, all 6 tours, 26 local offer photos, 5 integrated cities.`);
+console.log("PASS: Moscow and Petersburg open inside the shared winter guide.");
 console.log("PASS: three general Gorbilet CTAs use other_newyear_tr.");

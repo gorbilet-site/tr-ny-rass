@@ -103,6 +103,34 @@
     "title": "Гастрономическая экскурсия «По Казани со вкусом!» со скидкой 20%",
     "fetchedAt": "2026-11-04T12:00:33.448Z"
   },
+  "https://gorbilet.ru/msk/actions/ekskursija-po-byvshej-fabrike-krasnyj-oktjabr-s-konditerskim-master-klassom-so-skidkoj-40/": {
+    "src": "/offers/ekskursija-po-byvshej-fabrike-krasnyj-oktjabr-s-konditerskim-master-klassom-so-skidkoj-40.webp",
+    "sourceUrl": "https://media.gorbilet.ru/d0/72/68/a5/43/6d/PHX11391337_ChatGPT.png_2e5cf55e_2K.webp",
+    "pageUrl": "https://gorbilet.ru/msk/actions/ekskursija-po-byvshej-fabrike-krasnyj-oktjabr-s-konditerskim-master-klassom-so-skidkoj-40/",
+    "title": "Экскурсия по фабрике «Красный Октябрь» с шоколадным мастер-классом",
+    "fetchedAt": "2026-12-16T08:54:25.615Z"
+  },
+  "https://gorbilet.ru/msk/actions/kontsert-na-teplohode-diskoteka-8090-h-so-skidkoj-30/": {
+    "src": "/offers/kontsert-na-teplohode-diskoteka-8090-h-so-skidkoj-30.webp",
+    "sourceUrl": "https://media.gorbilet.ru/af/d1/16/c0/a3/7d/shutterstock_1936904506_db9q2Fd.webp",
+    "pageUrl": "https://gorbilet.ru/msk/actions/kontsert-na-teplohode-diskoteka-8090-h-so-skidkoj-30/",
+    "title": "Концерт «Диско хиты 80-90-х на корабле»",
+    "fetchedAt": "2026-12-16T08:54:25.991Z"
+  },
+  "https://gorbilet.ru/msk/actions/mjuzikl-shou-notr-dam-de-pari-so-skidkoj/": {
+    "src": "/offers/mjuzikl-shou-notr-dam-de-pari-so-skidkoj.webp",
+    "sourceUrl": "https://media.gorbilet.ru/3c/bb/f3/f7/55/c6/17.3000_2000_%D0%93%D0%9E%D0%A0%D0%91%D0%98%D0%9B%D0%95%D0%A2_%D0%BD%D0%BE%D1%82%D1%80_%D0%B4%D0%B0%D0%BC.webp",
+    "pageUrl": "https://gorbilet.ru/msk/actions/mjuzikl-shou-notr-dam-de-pari-so-skidkoj/",
+    "title": "Мюзикл-шоу «Нотр-Дам-де-Пари»",
+    "fetchedAt": "2026-12-16T08:54:25.923Z"
+  },
+  "https://gorbilet.ru/msk/actions/peshehodnaja-ekskursija-novogodnjaja-skazka-v-gorode/": {
+    "src": "/offers/peshehodnaja-ekskursija-novogodnjaja-skazka-v-gorode.webp",
+    "sourceUrl": "https://media.gorbilet.ru/6b/eb/20/21/68/fa/Photogenica-PHX420687070_lGdugi2_ANO6Ty4.webp",
+    "pageUrl": "https://gorbilet.ru/msk/actions/peshehodnaja-ekskursija-novogodnjaja-skazka-v-gorode/",
+    "title": "Новогодняя экскурсия по Москве с гаданием и чаем",
+    "fetchedAt": "2026-12-16T08:54:25.575Z"
+  },
   "https://gorbilet.ru/nn/actions/ekskursija-na-fabriku-elochnyh-igrushek-ariel-s-master-klassom/": {
     "src": "/offers/ekskursija-na-fabriku-elochnyh-igrushek-ariel-s-master-klassom.webp",
     "sourceUrl": "https://media.gorbilet.ru/21/5a/91/61/16/2d/shutterstock_347926118_vhW4VuU.webp",
@@ -147,6 +175,20 @@
       "promptFile": "project-notes/winter-photo-prompts.json"
     }
   },
+  "https://gorbilet.ru/spb/actions/avtobusnaja-ekskursija-novogodnij-vechernij-peterburg-s-elkami-i-jarmarkami-so-skidkoj-47/": {
+    "src": "/offers/avtobusnaja-ekskursija-novogodnij-vechernij-peterburg-s-elkami-i-jarmarkami-so-skidkoj-47.webp",
+    "sourceUrl": "https://media.gorbilet.ru/b4/c7/de/67/da/bc/shutterstock_1226363728.webp",
+    "pageUrl": "https://gorbilet.ru/spb/actions/avtobusnaja-ekskursija-novogodnij-vechernij-peterburg-s-elkami-i-jarmarkami-so-skidkoj-47/",
+    "title": "Автобусная экскурсия «Новогодний Петербург»",
+    "fetchedAt": "2026-12-16T08:54:24.775Z"
+  },
+  "https://gorbilet.ru/spb/actions/balet-shelkunchik-s-uchastiem-farukha-ruzimatova/": {
+    "src": "/offers/balet-shelkunchik-s-uchastiem-farukha-ruzimatova.webp",
+    "sourceUrl": "https://media.gorbilet.ru/ae/e5/e1/5e/b4/ec/1920x1080_%D0%B7%D0%B0%D0%B9%D1%86%D0%B5%D0%B2.webp",
+    "pageUrl": "https://gorbilet.ru/spb/actions/balet-shelkunchik-s-uchastiem-farukha-ruzimatova/",
+    "title": "Балет «Щелкунчик» с участием Фаруха Рузиматова и Ивана Зайцева в БКЗ «Октябрьский»",
+    "fetchedAt": "2026-12-16T08:54:25.157Z"
+  },
   "https://gorbilet.ru/spb/actions/chetyrehdnevnyj-tur-novyj-god-v-skazochnom-kenigsberge/": {
     "src": "/offers/chetyrehdnevnyj-tur-novyj-god-v-skazochnom-kenigsberge.webp",
     "sourceUrl": "https://media.gorbilet.ru/23/db/fc/e0/18/18/shutterstock_507250789_WVmFocQ.webp",
@@ -160,6 +202,20 @@
     "pageUrl": "https://gorbilet.ru/spb/actions/chetyrehdnevnyj-tur-vologodskij-novyj-god/",
     "title": "Четырёхдневный тур «Вологодский Новый год»",
     "fetchedAt": "2026-11-04T12:00:37.775Z"
+  },
+  "https://gorbilet.ru/spb/actions/odnodnevnyj-tur-v-kareliju-gornyj-park-ruskeala-i-vodopady-so-skidkoj-38/": {
+    "src": "/offers/odnodnevnyj-tur-v-kareliju-gornyj-park-ruskeala-i-vodopady-so-skidkoj-38.webp",
+    "sourceUrl": "https://media.gorbilet.ru/49/e1/18/a8/7a/99/image.png_7d37ee87_2K.webp",
+    "pageUrl": "https://gorbilet.ru/spb/actions/odnodnevnyj-tur-v-kareliju-gornyj-park-ruskeala-i-vodopady-so-skidkoj-38/",
+    "title": "В сердце Карелии: мраморный каньон «Рускеала» и водопады Ахвенкоски",
+    "fetchedAt": "2026-12-16T08:54:24.744Z"
+  },
+  "https://gorbilet.ru/spb/actions/spektakl-na-ldu-aladdin-i-povelitel-ognja/": {
+    "src": "/offers/spektakl-na-ldu-aladdin-i-povelitel-ognja.webp",
+    "sourceUrl": "https://media.gorbilet.ru/21/05/21/c6/05/9d/%D0%91%D0%B0%D0%BD%D0%BD%D0%B5%D1%80_479Uqdn.webp",
+    "pageUrl": "https://gorbilet.ru/spb/actions/spektakl-na-ldu-aladdin-i-povelitel-ognja/",
+    "title": "Спектакль на льду «Аладдин и Повелитель Огня» с Елизаветой Туктамышевой и Петром Гуменником",
+    "fetchedAt": "2026-12-16T08:54:25.143Z"
   },
   "https://gorbilet.ru/spb/actions/trehdnevnyj-tur-belorusskij-novyj-god/": {
     "src": "/offers/trehdnevnyj-tur-belorusskij-novyj-god.webp",
