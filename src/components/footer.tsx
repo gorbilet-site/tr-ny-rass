@@ -1,3 +1,4 @@
+import { Snowfall } from "./snowfall";
 import Link from "next/link";
 import { ArrowUpRight, Mail, MessageCircle, Send } from "lucide-react";
 import { Logo } from "./logo";
@@ -7,7 +8,8 @@ import { contacts, nav, site } from "@/lib/site";
 export function Footer() {
   return (
     <footer className="grain relative isolate overflow-hidden bg-blush text-ink">
-      <div className="shell relative pb-10 pt-20 sm:pt-28">
+      <Snowfall />
+      <div className="shell relative z-10 pb-10 pt-20 sm:pt-28">
         <div className="grid gap-14 lg:grid-cols-12">
           <div className="lg:col-span-5">
             <p className="display text-[clamp(2rem,8.4vw,3.6rem)] lg:text-[clamp(2rem,3.4vw,3.4rem)]">

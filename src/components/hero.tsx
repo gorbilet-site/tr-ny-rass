@@ -1,5 +1,7 @@
 "use client";
 
+import { Snowfall } from "./snowfall";
+
 import Link from "next/link";
 import { motion, useReducedMotion, useScroll, useTransform } from "motion/react";
 import { ArrowDown } from "lucide-react";
@@ -19,13 +21,14 @@ export function Hero() {
 
   return (
     <section ref={ref} className="grain relative isolate overflow-hidden bg-blush text-ink">
+      <Snowfall />
       {/* Светлая зимняя палитра */}
       <div aria-hidden className="pointer-events-none absolute inset-0 -z-10">
         <div className="absolute -right-[20%] -top-[30%] size-[80vw] rounded-full bg-[radial-gradient(circle,rgba(255,255,255,0.28),transparent_60%)]" />
         <div className="absolute -bottom-[40%] -left-[20%] size-[70vw] rounded-full bg-[radial-gradient(circle,rgba(20,80,190,0.35),transparent_65%)]" />
       </div>
 
-      <div className="shell relative pb-14 pt-28 sm:pb-20 sm:pt-36 lg:pb-32 lg:pt-40">
+      <div className="shell relative z-10 pb-14 pt-28 sm:pb-20 sm:pt-36 lg:pb-32 lg:pt-40">
         <motion.p
           className="inline-flex items-center gap-2.5 rounded-full border border-ink/15 bg-paper/30 py-1.5 pl-2 pr-4 text-[13px] font-medium backdrop-blur sm:text-sm"
           initial={reduce ? false : { opacity: 0, y: 12 }}

@@ -1,3 +1,3 @@
-:HL["/blackfriday-newyear-rass/_next/static/css/c2c912207c0b2f49.css","style"]
+:HL["/tr-ny-rass/_next/static/css/bdd4ba01a27b3d78.css","style"]
 1:[["children",{"s":"__PAGE__","h":128}]]
-0:{"b":"CdKEoL3Rg4CbmzcKK5gNM","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"VfYICSUiqwvbK4YvbbUfu","t":{"t":{"s":"","h":16,"c":"$Q1"}}}

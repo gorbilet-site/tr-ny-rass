@@ -6,7 +6,7 @@ export const site = {
   description:
     "Куда поехать на январские каникулы. Москва, Петербург, Калининград, Казань и Нижний Новгород с идеями для поездки и экскурсиями со скидками от Горбилета.",
   // Боевой домен сателлита. Можно задать через переменную окружения NEXT_PUBLIC_SITE_URL
-  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://newyear.gorbilet.ru",
+  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://gorbilet-site.github.io/tr-ny-rass",
   gorbilet: "https://gorbilet.ru/?utm_source=vk&utm_medium=rassilka_tr&utm_campaign=other_newyear_tr&utm_content=home",
 } as const;
 
