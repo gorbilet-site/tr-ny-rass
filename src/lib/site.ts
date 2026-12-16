@@ -12,13 +12,17 @@ export const site = {
 
 /**
  * UTM-разметка рассылки Туриста.
- * source vk, medium rassilka_tr, campaign moscow_newyear_<город>, content <последняя часть ссылки>
  */
 export const utm = {
   source: "vk",
   medium: "rassilka_tr",
-  campaignPrefix: "moscow_newyear_",
 } as const;
+
+export type GuideCity = "msk" | "spb" | "kaliningrad" | "kazan" | "nn";
+export type Campaign =
+  | "peshexcursion_msk" | "spektakl_msk" | "korabli_msk"
+  | "avtexcursion_spb" | "kareliya_spb" | "spektakl_spb" | "tury_spb" | "other_spb"
+  | "kaliningrad" | "kazan" | "nn" | "lead";
 
 /** Последняя часть ссылки без слэшей, например ekskursija-peshkom-po-amalienau */
 export function lastSegment(url: string) {
@@ -26,13 +30,14 @@ export function lastSegment(url: string) {
   return path[path.length - 1] ?? "home";
 }
 
-/** Добавляет UTM-метки к ссылке. city пишется в конец campaign */
-export function withUtm(url: string, city: string, content?: string) {
+/** Кампания определяет категорию предложения, term — город новогоднего гида. */
+export function withUtm(url: string, city: GuideCity, campaign: Campaign, content?: string) {
   const u = new URL(url);
   u.searchParams.set("utm_source", utm.source);
   u.searchParams.set("utm_medium", utm.medium);
-  u.searchParams.set("utm_campaign", `${utm.campaignPrefix}${city}`);
+  u.searchParams.set("utm_campaign", campaign);
   u.searchParams.set("utm_content", content ?? lastSegment(url));
+  u.searchParams.set("utm_term", `newyear_${city}`);
   return u.toString();
 }
 

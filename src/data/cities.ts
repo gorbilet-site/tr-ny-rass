@@ -1,9 +1,7 @@
-import { withUtm } from "@/lib/site";
+import { withUtm, type Campaign, type GuideCity } from "@/lib/site";
 
 export type Idea = {
   text: string;
-  /** Страница экскурсии на Горбилете, без UTM */
-  href?: string;
   /** Название экскурсии для плашки */
   ticket?: string;
   /** Что ждёт на экскурсии, одной строкой */
@@ -13,12 +11,12 @@ export type Idea = {
   discountUpTo?: boolean;
   price?: string;
   dates?: string;
-};
+} & ({ href: string; campaign: Campaign } | { href?: never; campaign?: never });
 
 type Base = {
   slug: string;
-  /** Город в utm_campaign: moscow_newyear_<utmCity> */
-  utmCity: string;
+  /** Код города в utm_term. */
+  utmCity: GuideCity;
   name: string;
   /** Предложный падеж для заголовков */
   inName: string;
@@ -51,7 +49,7 @@ export const cities: City[] = [
   {
     "kind": "list",
     "slug": "moskva",
-    "utmCity": "moscow",
+    "utmCity": "msk",
     "name": "Москва",
     "inName": "в Москве",
     "code": "МСК",
@@ -63,6 +61,7 @@ export const cities: City[] = [
       {
         "text": "Пройти по праздничному центру с гидом",
         "href": "https://gorbilet.ru/msk/actions/peshehodnaja-ekskursija-novogodnjaja-skazka-v-gorode/",
+        "campaign": "peshexcursion_msk",
         "ticket": "Новогодняя экскурсия по Москве",
         "note": "Городские истории, гадание и чай",
         "discount": 20,
@@ -76,6 +75,7 @@ export const cities: City[] = [
       {
         "text": "Сделать шоколад своими руками",
         "href": "https://gorbilet.ru/msk/actions/ekskursija-po-byvshej-fabrike-krasnyj-oktjabr-s-konditerskim-master-klassom-so-skidkoj-40/",
+        "campaign": "peshexcursion_msk",
         "ticket": "«Красный Октябрь» с мастер-классом",
         "note": "Экскурсия по бывшей фабрике и шоколадный мастер-класс",
         "discount": 50,
@@ -89,6 +89,7 @@ export const cities: City[] = [
       {
         "text": "Услышать музыку «Нотр-Дам-де-Пари»",
         "href": "https://gorbilet.ru/msk/actions/mjuzikl-shou-notr-dam-de-pari-so-skidkoj/",
+        "campaign": "spektakl_msk",
         "ticket": "Мюзикл-шоу «Нотр-Дам-де-Пари»",
         "note": "Вечер музыки из знаменитого мюзикла",
         "discount": 20,
@@ -102,6 +103,7 @@ export const cities: City[] = [
       {
         "text": "Потанцевать под хиты 80–90-х на корабле",
         "href": "https://gorbilet.ru/msk/actions/kontsert-na-teplohode-diskoteka-8090-h-so-skidkoj-30/",
+        "campaign": "korabli_msk",
         "ticket": "«Диско хиты 80–90-х на корабле»",
         "note": "Концерт на теплоходе в январские каникулы",
         "discountUpTo": false,
@@ -128,6 +130,7 @@ export const cities: City[] = [
       {
         "text": "Увидеть праздничный Петербург из тёплого автобуса",
         "href": "https://gorbilet.ru/spb/actions/avtobusnaja-ekskursija-novogodnij-vechernij-peterburg-s-elkami-i-jarmarkami-so-skidkoj-47/",
+        "campaign": "avtexcursion_spb",
         "ticket": "Автобусная экскурсия «Новогодний Петербург»",
         "note": "Вечерний город в праздничной иллюминации",
         "discount": 59,
@@ -141,6 +144,7 @@ export const cities: City[] = [
       {
         "text": "Съездить в зимнюю Карелию на один день",
         "href": "https://gorbilet.ru/spb/actions/odnodnevnyj-tur-v-kareliju-gornyj-park-ruskeala-i-vodopady-so-skidkoj-38/",
+        "campaign": "kareliya_spb",
         "ticket": "«Рускеала» и водопады Ахвенкоски",
         "note": "Мраморный каньон и карельские пейзажи",
         "discount": 41,
@@ -154,6 +158,7 @@ export const cities: City[] = [
       {
         "text": "Посмотреть сказку «Аладдин» на льду",
         "href": "https://gorbilet.ru/spb/actions/spektakl-na-ldu-aladdin-i-povelitel-ognja/",
+        "campaign": "spektakl_spb",
         "ticket": "«Аладдин и Повелитель Огня»",
         "note": "Спектакль на льду с Елизаветой Туктамышевой и Петром Гуменником",
         "discountUpTo": false,
@@ -166,6 +171,7 @@ export const cities: City[] = [
       {
         "text": "Сходить на балет «Щелкунчик»",
         "href": "https://gorbilet.ru/spb/actions/balet-shelkunchik-s-uchastiem-farukha-ruzimatova/",
+        "campaign": "spektakl_spb",
         "ticket": "«Щелкунчик» в БКЗ «Октябрьский»",
         "note": "С участием Фаруха Рузиматова и Ивана Зайцева",
         "discountUpTo": false,
@@ -195,6 +201,7 @@ export const cities: City[] = [
       {
         "text": "Купить настоящий кёнигсбергский марципан после обзорной экскурсии",
         "href": "https://gorbilet.ru/kaliningrad/actions/ekskursija-po-kaliningradu-na-dvuhetazhnom-avtobuse-so-skidkoj-20/",
+        "campaign": "kaliningrad",
         "ticket": "Обзорная экскурсия на двухэтажном автобусе",
         "note": "Главные места города и дегустация марципана",
         "discount": 20,
@@ -208,6 +215,7 @@ export const cities: City[] = [
       {
         "text": "Прогуляться по Амалиенау",
         "href": "https://gorbilet.ru/kaliningrad/actions/ekskursija-peshkom-po-amalienau/",
+        "campaign": "kaliningrad",
         "ticket": "Пешеходная экскурсия по Амалиенау",
         "note": "Немецкие виллы, тихие улицы и поиск хомлина Антошки",
         "discount": 20,
@@ -221,6 +229,7 @@ export const cities: City[] = [
       {
         "text": "Продегустировать пенное в пивоварне",
         "href": "https://gorbilet.ru/kaliningrad/actions/avtobusnaja-ekskursija-vechernij-kaliningrad-s-degustatsiej/",
+        "campaign": "kaliningrad",
         "ticket": "Вечерний Калининград с дегустацией",
         "note": "Огни города, марципан и пенное на заводе «Понарт»",
         "discount": 20,
@@ -234,6 +243,7 @@ export const cities: City[] = [
       {
         "text": "Увидеть, как из самородка янтаря получается украшение",
         "href": "https://gorbilet.ru/kaliningrad/actions/avtobusnaja-ekskursija-v-jantarnyj-i-svetlogorsk-s-posescheniem-proizvodstva-jantarja/",
+        "campaign": "kaliningrad",
         "ticket": "Поездка в Янтарный и Светлогорск",
         "note": "Производство янтаря, Приморский карьер и парк Беккера",
         "discount": 20,
@@ -261,6 +271,7 @@ export const cities: City[] = [
       {
         "text": "Попасть в «Дворец впечатлений»",
         "href": "https://gorbilet.ru/kazan/actions/art-muzej-dvorets-vpechatlenij-so-skidkoj-30/",
+        "campaign": "kazan",
         "ticket": "Арт-музей «Дворец впечатлений»",
         "note": "Три этажа иллюзий от зеркальных миров до волшебного леса",
         "discount": 30,
@@ -274,6 +285,7 @@ export const cities: City[] = [
       {
         "text": "Попробовать настоящий баурсак",
         "href": "https://gorbilet.ru/kazan/actions/avtobusno-peshehodnaja-ekskursija-den-kazani-so-skidkoj-do-37/",
+        "campaign": "kazan",
         "ticket": "Экскурсия «День Казани»",
         "note": "Главные маршруты города и дегустация татарской кухни",
         "discount": 20,
@@ -287,6 +299,7 @@ export const cities: City[] = [
       {
         "text": "Увидеть вечернюю панораму с колеса обозрения",
         "href": "https://gorbilet.ru/kazan/actions/avtobusno-peshehodnaja-ekskursija-nochnaja-kazan-s-kataniem-na-kolese-obozrenija/",
+        "campaign": "kazan",
         "ticket": "«Ночная Казань» с колесом обозрения",
         "note": "Город в огнях с высоты и старинные татарские легенды",
         "discount": 17,
@@ -300,6 +313,7 @@ export const cities: City[] = [
       {
         "text": "Приготовить эчпочмак",
         "href": "https://gorbilet.ru/kazan/actions/gastronomicheskaja-ekskursija-po-kazani-so-vkusom-so-skidkoj-20/",
+        "campaign": "kazan",
         "ticket": "Гастрономическая экскурсия «Казань со вкусом»",
         "note": "Музей чая, Старо-Татарская слобода и мастер-класс по эчпочмакам",
         "discount": 20,
@@ -324,6 +338,7 @@ export const cities: City[] = [
       {
         "text": "Увидеть Нижегородский кремль в праздничной иллюминации",
         "href": "https://gorbilet.ru/nn/actions/peshehodnaja-ekskursija-legendy-i-predanija-nizhegorodskogo-kremlja/",
+        "campaign": "nn",
         "ticket": "Экскурсия «Легенды и предания Нижегородского кремля»",
         "note": "Прогулка по крепости с историями, которые знают только местные",
         "discount": 78,
@@ -340,6 +355,7 @@ export const cities: City[] = [
       {
         "text": "Съездить в гости к сказочным оленям",
         "href": "https://gorbilet.ru/nn/actions/ekskursija-v-kopore-i-nikola-kljuch-v-gosti-k-skazochnym-olenjam/",
+        "campaign": "nn",
         "ticket": "Поездка в Копорье и Никола Ключ",
         "note": "Олени, избушка Бабы Яги и родник святого Николая",
         "discount": 15,
@@ -353,6 +369,7 @@ export const cities: City[] = [
       {
         "text": "Заглянуть на фабрику ёлочных игрушек «Ариель»",
         "href": "https://gorbilet.ru/nn/actions/ekskursija-na-fabriku-elochnyh-igrushek-ariel-s-master-klassom/",
+        "campaign": "nn",
         "ticket": "Фабрика ёлочных игрушек «Ариель»",
         "note": "Стеклодувный цех, музей игрушки и мастер-класс по росписи",
         "discount": 15,
@@ -366,6 +383,7 @@ export const cities: City[] = [
       {
         "text": "Посетить усадьбу Рукавишниковых",
         "href": "https://gorbilet.ru/nn/actions/ekskursija-po-nizhnemu-novgorodu-s-posescheniem-usadby-rukavishnikovyh-i-obedom/",
+        "campaign": "nn",
         "ticket": "Обзорная экскурсия с усадьбой Рукавишниковых",
         "note": "Главные места города, усадьба и обед",
         "discount": 15,
@@ -385,11 +403,11 @@ export function getCity(slug: string) {
 
 /** Куда ведёт клик по городу с лид-магнитом */
 export function leadHref(c: LeadCity) {
-  return withUtm(c.leadUrl ?? c.fallbackUrl, c.utmCity, c.leadUrl ? c.leadContent : undefined);
+  return withUtm(c.leadUrl ?? c.fallbackUrl, c.utmCity, "lead", c.leadUrl ? c.leadContent : undefined);
 }
 
 export function ideaHref(c: ListCity, idea: Idea) {
-  return idea.href ? withUtm(idea.href, c.utmCity) : undefined;
+  return idea.href ? withUtm(idea.href, c.utmCity, idea.campaign) : undefined;
 }
 
 /** «−20%» */

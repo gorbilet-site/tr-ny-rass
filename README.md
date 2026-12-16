@@ -24,4 +24,8 @@
 
 ## Разметка
 
-Существующая схема сохранена: source=vk, medium=rassilka_tr, campaign=moscow_newyear_<город>, content — последний сегмент ссылки. Общие переходы: campaign=other_newyear_tr, content=home. Контакт сообщества: https://vk.ru/gorbilet_travel.
+Для всех предложений используются `utm_source=vk` и `utm_medium=rassilka_tr`. В `utm_content` передаётся последний сегмент адреса, в `utm_term` — код новогоднего гида (`newyear_msk`, `newyear_spb`, `newyear_kaliningrad`, `newyear_kazan` или `newyear_nn`).
+
+В Москве и Петербурге `utm_campaign` задаёт категорию с кодом города. В Калининграде, Казани и Нижнем Новгороде кампания совпадает с кодом города. Туры из Петербурга по России относятся к `tury_spb`, поездка в Беларусь — к `other_spb`. У всех шести туров стоит `utm_term=newyear_spb`.
+
+Для переходов на главную Горбилета сохранены `utm_campaign=other_newyear_tr` и `utm_content=home` без городской метки. Адрес сообщества https://vk.ru/gorbilet_travel остаётся без UTM.

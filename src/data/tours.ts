@@ -12,9 +12,10 @@ export type Tour = {
   dates: string;
   stops: string[];
   href: string;
+  campaign: "tury_spb" | "other_spb";
 };
 
-/** Готовые новогодние туры из Петербурга. utm_campaign moscow_newyear_spb, utm_content по адресу тура */
+/** Для всех туров город гида — Петербург, город отправления. */
 export const tours: Tour[] = [
   {
     "title": "Новый год в сказочном Кёнигсберге",
@@ -27,6 +28,7 @@ export const tours: Tour[] = [
       "Зеленоградск"
     ],
     "href": "https://gorbilet.ru/spb/actions/chetyrehdnevnyj-tur-novyj-god-v-skazochnom-kenigsberge/",
+    "campaign": "tury_spb",
     "discountUpTo": false,
     "price": "24 930 ₽",
     "dates": "31 декабря (чт) в 12:00"
@@ -41,6 +43,7 @@ export const tours: Tour[] = [
       "Полоцк"
     ],
     "href": "https://gorbilet.ru/spb/actions/trehdnevnyj-tur-belorusskij-novyj-god/",
+    "campaign": "other_spb",
     "discountUpTo": false,
     "price": "19 430 ₽",
     "dates": "30 декабря (ср) в 07:00"
@@ -56,6 +59,7 @@ export const tours: Tour[] = [
       "Лосиная ферма"
     ],
     "href": "https://gorbilet.ru/spb/actions/trekhdnevnyi-tur-yaroslavl-kostroma-v-gosti-k-snegurochke-so-skidkoi/",
+    "campaign": "tury_spb",
     "discountUpTo": false,
     "price": "30 555 ₽",
     "dates": "03 января (вс) в 08:00"
@@ -69,6 +73,7 @@ export const tours: Tour[] = [
       "Москва"
     ],
     "href": "https://gorbilet.ru/spb/actions/trehdnevnyj-tur-novyj-god-v-moskve-v-tsentre-sobytij/",
+    "campaign": "tury_spb",
     "discountUpTo": false,
     "price": "17 595 ₽",
     "dates": "31 декабря (чт) в 11:00"
@@ -84,6 +89,7 @@ export const tours: Tour[] = [
       "Старица"
     ],
     "href": "https://gorbilet.ru/spb/actions/trehdnevnyj-tur-novyj-god-v-tverskoj-gubernii/",
+    "campaign": "tury_spb",
     "discountUpTo": false,
     "price": "23 364 ₽",
     "dates": "31 декабря (чт) в 07:00"
@@ -99,13 +105,14 @@ export const tours: Tour[] = [
       "Череповец"
     ],
     "href": "https://gorbilet.ru/spb/actions/chetyrehdnevnyj-tur-vologodskij-novyj-god/",
+    "campaign": "tury_spb",
     "discountUpTo": false,
     "price": "26 890 ₽",
     "dates": "30 декабря (ср) в 07:00"
   }
 ];
 
-export const tourHref = (t: Tour) => withUtm(t.href, "spb");
+export const tourHref = (t: Tour) => withUtm(t.href, "spb", t.campaign);
 
 export function daysWord(n: number) {
   return n === 1 ? "день" : n < 5 ? "дня" : "дней";

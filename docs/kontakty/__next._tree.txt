@@ -1,4 +1,4 @@
 :HL["/tr-ny-rass/_next/static/css/50e31464af88ad56.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"kontakty","h":64,"c":"$Q2"}]]
-0:{"b":"yXiLVcYjgl5HqtNksvFcR","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"L1KSg92f2T02zEWAVHQF8","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
