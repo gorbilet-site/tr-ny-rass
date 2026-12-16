@@ -1,5 +1,5 @@
-:HL["/tr-ny-rass/_next/static/css/bdd4ba01a27b3d78.css","style"]
+:HL["/tr-ny-rass/_next/static/css/50e31464af88ad56.css","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"nizhnij-novgorod","s":[]},"h":96,"c":"$Q3"}]]
 1:[["children",{"s":"goroda","h":64,"c":"$Q2"}]]
-0:{"b":"VfYICSUiqwvbK4YvbbUfu","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"yXiLVcYjgl5HqtNksvFcR","t":{"t":{"s":"","h":16,"c":"$Q1"}}}

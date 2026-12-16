@@ -5,6 +5,7 @@ import { MaskLines, Reveal, SplitFlap } from "@/components/motion";
 import { discountLabel, ideaHref, listCities, type ListCity } from "@/data/cities";
 import { site } from "@/lib/site";
 import { OfferPhoto } from "./offer-photo";
+import { Snowfall } from "./snowfall";
 
 /** Страница города. Используется и в Next.js, и в однофайловой сборке */
 export function CityView({ city }: { city: ListCity }) {
@@ -28,7 +29,8 @@ export function CityView({ city }: { city: ListCity }) {
     <>
       <section className="grain relative isolate overflow-hidden bg-blush text-ink">
         <div aria-hidden className="pointer-events-none absolute -right-[25%] -top-[40%] -z-10 size-[80vw] rounded-full bg-[radial-gradient(circle,rgba(255,255,255,0.28),transparent_60%)]" />
-        <div className="shell pb-16 pt-28 sm:pb-24 sm:pt-36">
+        <Snowfall />
+        <div className="shell relative z-10 pb-16 pt-28 sm:pb-24 sm:pt-36">
           <Link href="/#kuda" className="group inline-flex items-center gap-2 text-[15px] font-medium text-ink/75 hover:text-ink">
             <ArrowLeft className="size-4 transition-transform group-hover:-translate-x-1" />
             Все направления
